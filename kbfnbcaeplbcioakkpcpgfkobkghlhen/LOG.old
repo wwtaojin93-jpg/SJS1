@@ -1,0 +1,21 @@
+2026/06/07-11:34:48.989 2b80 Reusing MANIFEST C:\Users\gafar\AppData\Local\Google\Chrome\User Data\Profile 1\Local Extension Settings\kbfnbcaeplbcioakkpcpgfkobkghlhen/MANIFEST-000001
+2026/06/07-11:34:48.990 2b80 Recovering log #2750
+2026/06/07-11:34:49.061 2b80 Reusing old log C:\Users\gafar\AppData\Local\Google\Chrome\User Data\Profile 1\Local Extension Settings\kbfnbcaeplbcioakkpcpgfkobkghlhen/002750.log 
+2026/06/07-11:34:49.061 2b80 Delete type=2 #2749
+2026/06/07-11:34:49.061 2b80 Delete type=2 #2751
+2026/06/07-11:34:51.938 2f00 Level-0 table #2755: started
+2026/06/07-11:34:51.984 2f00 Level-0 table #2755: 1787139 bytes OK
+2026/06/07-11:34:51.992 2f00 Delete type=0 #2750
+2026/06/07-11:34:57.164 3bb8 Compacting 1@1 + 1@2 files
+2026/06/07-11:34:57.170 3bb8 Generated table #2756@1: 34 keys, 45392 bytes
+2026/06/07-11:34:57.171 3bb8 Compacted 1@1 + 1@2 files => 45392 bytes
+2026/06/07-11:34:57.172 3bb8 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/06/07-11:34:57.173 3bb8 Delete type=2 #2752
+2026/06/07-11:34:57.173 3bb8 Delete type=2 #2755
+2026/06/07-20:55:09.518 3bb8 Level-0 table #2758: started
+2026/06/07-20:55:09.530 3bb8 Level-0 table #2758: 1203431 bytes OK
+2026/06/07-20:55:09.531 3bb8 Delete type=0 #2754
+2026/06/07-20:55:10.376 3bb8 Compacting 1@1 + 1@2 files
+2026/06/07-20:55:10.379 3bb8 Generated table #2759@1: 34 keys, 47563 bytes
+2026/06/07-20:55:10.379 3bb8 Compacted 1@1 + 1@2 files => 47563 bytes
+2026/06/07-20:55:10.379 3bb8 compacted to: files[ 0 0 1 0 0 0 0 ]

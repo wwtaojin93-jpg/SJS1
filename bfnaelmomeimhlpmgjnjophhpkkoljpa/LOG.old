@@ -1,0 +1,71 @@
+2026/06/07-11:34:49.338 2b80 Reusing MANIFEST C:\Users\gafar\AppData\Local\Google\Chrome\User Data\Profile 1\Local Extension Settings\bfnaelmomeimhlpmgjnjophhpkkoljpa/MANIFEST-000001
+2026/06/07-11:34:49.347 2b80 Recovering log #35132
+2026/06/07-11:34:49.383 2b80 Level-0 table #35135: started
+2026/06/07-11:34:49.394 2b80 Level-0 table #35135: 913730 bytes OK
+2026/06/07-11:34:49.397 2b80 Delete type=0 #35132
+2026/06/07-11:37:19.539 3bb8 Level-0 table #35138: started
+2026/06/07-11:37:19.550 3bb8 Level-0 table #35138: 1120281 bytes OK
+2026/06/07-11:37:19.551 3bb8 Delete type=0 #35136
+2026/06/07-11:56:18.492 3bb8 Level-0 table #35140: started
+2026/06/07-11:56:18.502 3bb8 Level-0 table #35140: 1120461 bytes OK
+2026/06/07-11:56:18.503 3bb8 Delete type=0 #35137
+2026/06/07-11:56:18.504 3bb8 Compacting 4@0 + 1@1 files
+2026/06/07-11:56:18.524 3bb8 Generated table #35141@0: 10 keys, 493685 bytes
+2026/06/07-11:56:18.524 3bb8 Compacted 4@0 + 1@1 files => 493685 bytes
+2026/06/07-11:56:18.525 3bb8 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/06/07-11:56:18.525 3bb8 Delete type=2 #35131
+2026/06/07-11:56:18.525 3bb8 Delete type=2 #35133
+2026/06/07-11:56:18.525 3bb8 Delete type=2 #35135
+2026/06/07-11:56:18.526 3bb8 Delete type=2 #35138
+2026/06/07-11:56:18.526 3bb8 Delete type=2 #35140
+2026/06/07-12:05:11.767 3bb8 Level-0 table #35143: started
+2026/06/07-12:05:11.782 3bb8 Level-0 table #35143: 1077880 bytes OK
+2026/06/07-12:05:11.783 3bb8 Delete type=0 #35139
+2026/06/07-12:37:18.686 3bb8 Level-0 table #35145: started
+2026/06/07-12:37:18.699 3bb8 Level-0 table #35145: 914376 bytes OK
+2026/06/07-12:37:18.701 3bb8 Delete type=0 #35142
+2026/06/07-12:40:47.865 28f4 Level-0 table #35147: started
+2026/06/07-12:40:47.876 28f4 Level-0 table #35147: 1078007 bytes OK
+2026/06/07-12:40:47.877 28f4 Delete type=0 #35144
+2026/06/07-12:50:03.539 28f4 Level-0 table #35149: started
+2026/06/07-12:50:03.551 28f4 Level-0 table #35149: 914644 bytes OK
+2026/06/07-12:50:03.553 28f4 Delete type=0 #35146
+2026/06/07-12:50:03.554 3bb8 Compacting 4@0 + 1@1 files
+2026/06/07-12:50:03.571 3bb8 Generated table #35150@0: 10 keys, 493980 bytes
+2026/06/07-12:50:03.571 3bb8 Compacted 4@0 + 1@1 files => 493980 bytes
+2026/06/07-12:50:03.572 3bb8 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/06/07-12:50:03.572 3bb8 Delete type=2 #35141
+2026/06/07-12:50:03.572 3bb8 Delete type=2 #35143
+2026/06/07-12:50:03.572 3bb8 Delete type=2 #35145
+2026/06/07-12:50:03.572 3bb8 Delete type=2 #35147
+2026/06/07-12:50:03.572 3bb8 Delete type=2 #35149
+2026/06/07-12:53:17.831 3bb8 Level-0 table #35152: started
+2026/06/07-12:53:17.842 3bb8 Level-0 table #35152: 1078171 bytes OK
+2026/06/07-12:53:17.842 3bb8 Delete type=0 #35148
+2026/06/07-13:24:24.690 3bb8 Level-0 table #35154: started
+2026/06/07-13:24:24.700 3bb8 Level-0 table #35154: 914928 bytes OK
+2026/06/07-13:24:24.701 3bb8 Delete type=0 #35151
+2026/06/07-14:16:03.985 3bb8 Level-0 table #35156: started
+2026/06/07-14:16:03.995 3bb8 Level-0 table #35156: 1078325 bytes OK
+2026/06/07-14:16:03.996 3bb8 Delete type=0 #35153
+2026/06/07-21:25:29.726 3bb8 Level-0 table #35158: started
+2026/06/07-21:25:29.734 3bb8 Level-0 table #35158: 915260 bytes OK
+2026/06/07-21:25:29.736 3bb8 Delete type=0 #35155
+2026/06/07-21:25:29.737 3bb8 Compacting 4@0 + 1@1 files
+2026/06/07-21:25:29.749 3bb8 Generated table #35159@0: 10 keys, 494288 bytes
+2026/06/07-21:25:29.749 3bb8 Compacted 4@0 + 1@1 files => 494288 bytes
+2026/06/07-21:25:29.750 3bb8 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/06/07-21:25:29.750 3bb8 Delete type=2 #35150
+2026/06/07-21:25:29.750 3bb8 Delete type=2 #35152
+2026/06/07-21:25:29.750 3bb8 Delete type=2 #35154
+2026/06/07-21:25:29.751 3bb8 Delete type=2 #35156
+2026/06/07-21:25:29.751 3bb8 Delete type=2 #35158
+2026/06/07-21:31:26.828 3bb8 Level-0 table #35161: started
+2026/06/07-21:31:26.840 3bb8 Level-0 table #35161: 1078507 bytes OK
+2026/06/07-21:31:26.842 3bb8 Delete type=0 #35157
+2026/06/07-21:51:01.663 3bb8 Level-0 table #35163: started
+2026/06/07-21:51:01.674 3bb8 Level-0 table #35163: 915611 bytes OK
+2026/06/07-21:51:01.676 3bb8 Delete type=0 #35160
+2026/06/07-22:04:17.105 3bb8 Level-0 table #35165: started
+2026/06/07-22:04:17.115 3bb8 Level-0 table #35165: 1078647 bytes OK
+2026/06/07-22:04:17.116 3bb8 Delete type=0 #35162
